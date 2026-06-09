@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  <strong>Workspace quản lý trung tâm cho đội vận hành tài sản, phụ trách phòng, dịch vụ, nội dung, nhân sự và analytics.</strong>
+  <strong>Không gian quản lý trung tâm cho đội vận hành tài sản, phụ trách phòng, dịch vụ, nội dung, nhân sự và phân tích dữ liệu.</strong>
 </p>
 
 <p align="center">
-  Smart CMS là lớp điều phối dành cho đội khách sạn để quản lý room operations, service requests,
-  menu, content, messaging và khả năng phản hồi của nhân sự tại tài sản.
+  Smart CMS là lớp điều phối dành cho đội khách sạn để quản lý vận hành phòng, yêu cầu phục vụ,
+  menu, nội dung, liên lạc nội bộ và khả năng phản hồi của nhân sự tại tài sản.
 </p>
 
 <p align="center">
@@ -40,12 +40,12 @@ Smart CMS là ứng dụng quản lý hướng nhân sự trong hệ sinh thái 
 Nó phụ trách:
 
 - Đặt phòng và trạng thái phòng,
-- Booking dịch vụ và service requests,
+- Đặt dịch vụ và yêu cầu phục vụ,
 - Chỉnh sửa menu,
-- Content và services,
+- Nội dung và dịch vụ,
 - Nhắn tin vận hành nội bộ,
 - Quản lý nhân sự,
-- Analytics dashboard.
+- Bảng điều khiển phân tích.
 
 ## Xem Nhanh Giao Diện
 
@@ -58,16 +58,16 @@ Nó phụ trách:
 
 ## Các Khu Vực Vận Hành Chính
 
-- Overview dashboard
-- Analytics
-- Room reservations
-- Room status và room details
-- Service bookings
-- Service request management
-- Menu editor
-- Content and services
-- Messages
-- Staff management
+- Bảng tổng quan
+- Phân tích dữ liệu
+- Đặt phòng
+- Trạng thái phòng và chi tiết phòng
+- Đặt dịch vụ
+- Quản lý yêu cầu phục vụ
+- Trình chỉnh sửa menu
+- Nội dung và dịch vụ
+- Tin nhắn
+- Quản lý nhân sự
 
 ## Vì Sao Nó Quan Trọng
 
@@ -91,4 +91,4 @@ Nó cho đội vận hành tài sản một nơi trung tâm để điều phối
 
 ## Lưu Ý Closed-Source
 
-Đây là sản phẩm closed-source và repo này chỉ tồn tại để chứa tài liệu public giới thiệu sản phẩm.
+Đây là sản phẩm closed-source và repo này chỉ tồn tại để chứa tài liệu công khai giới thiệu sản phẩm.
