@@ -41,13 +41,13 @@ Smart CMS is the staff-facing management app in the Hospitality Suite ecosystem.
 
 It is responsible for:
 
-- room reservations and room status,
-- service bookings and service requests,
-- menu editing,
-- content and services,
-- internal operations messaging,
-- staff management,
-- analytics dashboards.
+- Room reservations and room status,
+- Service bookings and service requests,
+- Menu editing,
+- Content and services,
+- Internal operations messaging,
+- Staff management,
+- Analytics dashboards.
 
 ## Why It Feels Operationally Useful
 
@@ -84,10 +84,10 @@ Smart CMS is where guest demand becomes staff action.
 
 It gives the property team a central place to coordinate:
 
-- what the guest can request,
-- how services are represented,
-- who handles service execution,
-- which operations need attention today.
+- What the guest can request,
+- How services are represented,
+- Who handles service execution,
+- Which operations need attention today.
 
 ## Management Value
 

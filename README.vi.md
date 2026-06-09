@@ -39,13 +39,13 @@ Smart CMS là ứng dụng quản lý hướng nhân sự trong hệ sinh thái 
 
 Nó phụ trách:
 
-- đặt phòng và trạng thái phòng,
-- booking dịch vụ và service requests,
-- chỉnh sửa menu,
-- content và services,
-- nhắn tin vận hành nội bộ,
-- quản lý nhân sự,
-- analytics dashboard.
+- Đặt phòng và trạng thái phòng,
+- Booking dịch vụ và service requests,
+- Chỉnh sửa menu,
+- Content và services,
+- Nhắn tin vận hành nội bộ,
+- Quản lý nhân sự,
+- Analytics dashboard.
 
 ## Xem Nhanh Giao Diện
 
@@ -75,10 +75,10 @@ Smart CMS là nơi nhu cầu của khách trở thành hành động của nhân
 
 Nó cho đội vận hành tài sản một nơi trung tâm để điều phối:
 
-- khách có thể yêu cầu gì,
-- dịch vụ được trình bày ra sao,
-- ai chịu trách nhiệm thực thi,
-- hoạt động nào cần được chú ý trong ngày.
+- Khách có thể yêu cầu gì,
+- Dịch vụ được trình bày ra sao,
+- Ai chịu trách nhiệm thực thi,
+- Hoạt động nào cần được chú ý trong ngày.
 
 ## Tình Trạng Phát Hành
 
